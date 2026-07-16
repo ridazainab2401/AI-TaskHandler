@@ -32,3 +32,6 @@ cache.pkl
 
 # VS Code settings (optional)
 .vscode/
+
+#node_modules/
+frontend/node_modules/
